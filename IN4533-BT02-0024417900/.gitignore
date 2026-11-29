@@ -1,0 +1,16 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+out/
+
+# IDE / VS / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Secrets & local config (KHONG dua mat khau that len GitHub)
+appsettings.Development.json
+appsettings.Local.json
+.env
+*.env
